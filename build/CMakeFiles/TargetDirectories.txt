@@ -1,0 +1,3 @@
+/home/ashwin/MiniRedis/build/CMakeFiles/miniredis.dir
+/home/ashwin/MiniRedis/build/CMakeFiles/edit_cache.dir
+/home/ashwin/MiniRedis/build/CMakeFiles/rebuild_cache.dir
